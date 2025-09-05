@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+ENV/
+.idea/
+.vscode/
+
+# Local env
+.env
+
+# Docker
+db_data/
+.DS_Store
+
+# Others
+*.log
+
